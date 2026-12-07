@@ -1,0 +1,8 @@
+- Fixed city alias lookup to ignore case and normalize whitespace.
+- Fixed experience parsing to use the lowest accepted year value (including ranges).
+- Fixed duplicate detection to compare company, title and normalized city case-insensitively.
+- URL query parameters do not affect duplicate identity because the documented identity is company + title + city.
+- Added `search()` with optional city and role filters, fresher toggle and newest-first sorting.
+- Added a dependency-free WSGI `GET /jobs` API; run it with `python app.py`.
+- Kept the supplied dataset and tests unchanged; no framework or frontend was added.
+- Not deployed: no hosting account or deployment credentials were provided.
